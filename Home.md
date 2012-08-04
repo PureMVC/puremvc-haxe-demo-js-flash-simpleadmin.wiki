@@ -1,0 +1,1 @@
+Welcome to the puremvc-haxe-demo-js-flash-simpleadmin wiki!
